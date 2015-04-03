@@ -1,7 +1,7 @@
 Welcome to the Tebu wiki!
 
 ###Pabrik Ikon
-
+Skrip ini berfungsi untuk memproduksi berkas PNG (fixed).
 <pre>
 #!/bin/bash
 echo "actions | apps | categories | devices | emblems  "
